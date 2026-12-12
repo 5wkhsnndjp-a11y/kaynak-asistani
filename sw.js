@@ -1,0 +1,1 @@
+const cache='kaynak-v1';self.addEventListener('install',e=>e.waitUntil(caches.open(cache).then(c=>c.addAll(['./','./index.html','./manifest.json','./icon.png','./icon512.png','./wps101.jpg','./wps100.jpg','./wps103.jpg']))));self.addEventListener('fetch',e=>{if(e.request.method==='GET')e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
